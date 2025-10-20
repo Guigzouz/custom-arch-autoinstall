@@ -1,0 +1,5 @@
+quickshell-git
+caelestia-cli
+caelestia-shell-git
+material-symbols
+caskaydia-cove-nerd
